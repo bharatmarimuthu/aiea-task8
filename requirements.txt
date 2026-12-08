@@ -1,0 +1,5 @@
+langchain>=1.5
+langchain-core>=1.9
+langchain-ollama>=1.2
+numpy
+pytest
