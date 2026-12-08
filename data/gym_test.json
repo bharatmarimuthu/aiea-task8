@@ -1,0 +1,114 @@
+[
+  {
+    "id": "gym_1",
+    "hops": 1,
+    "question": "Can the plank be done with just bodyweight?",
+    "gold_query": "requires_equipment(plank, bodyweight)",
+    "answer": true
+  },
+  {
+    "id": "gym_2",
+    "hops": 1,
+    "question": "Does the bicep curl work the chest?",
+    "gold_query": "targets(bicep_curl, chest)",
+    "answer": false
+  },
+  {
+    "id": "gym_3",
+    "hops": 2,
+    "question": "Is the bench press a compound exercise?",
+    "gold_query": "compound_exercise(bench_press)",
+    "answer": true
+  },
+  {
+    "id": "gym_4",
+    "hops": 2,
+    "question": "Is the bicep curl a compound exercise?",
+    "gold_query": "compound_exercise(bicep_curl)",
+    "answer": false
+  },
+  {
+    "id": "gym_5",
+    "hops": 3,
+    "question": "Is the bicep curl an isolation exercise?",
+    "gold_query": "isolation_exercise(bicep_curl)",
+    "answer": true
+  },
+  {
+    "id": "gym_6",
+    "hops": 3,
+    "question": "Is the push up an isolation exercise?",
+    "gold_query": "isolation_exercise(push_up)",
+    "answer": false
+  },
+  {
+    "id": "gym_7",
+    "hops": 2,
+    "question": "Is the plank an upper body exercise?",
+    "gold_query": "upper_body_exercise(plank)",
+    "answer": false
+  },
+  {
+    "id": "gym_8",
+    "hops": 2,
+    "question": "Is the pull up an upper body exercise?",
+    "gold_query": "upper_body_exercise(pull_up)",
+    "answer": true
+  },
+  {
+    "id": "gym_9",
+    "hops": 2,
+    "question": "If I only have dumbbells and my bodyweight, can I do the barbell squat?",
+    "gold_query": "possible_exercises(barbell_squat, [dumbbell, bodyweight])",
+    "answer": false
+  },
+  {
+    "id": "gym_10",
+    "hops": 2,
+    "question": "If I only have dumbbells and my bodyweight, can I do the push up?",
+    "gold_query": "possible_exercises(push_up, [dumbbell, bodyweight])",
+    "answer": true
+  },
+  {
+    "id": "gym_11",
+    "hops": 3,
+    "question": "Is the push up a good home workout?",
+    "gold_query": "home_workout(push_up)",
+    "answer": true
+  },
+  {
+    "id": "gym_12",
+    "hops": 3,
+    "question": "Is the plank a good home workout?",
+    "gold_query": "home_workout(plank)",
+    "answer": false
+  },
+  {
+    "id": "gym_13",
+    "hops": 2,
+    "question": "Do the bench press and the pull up make a push-pull pair?",
+    "gold_query": "push_pull_pair(bench_press, pull_up)",
+    "answer": true
+  },
+  {
+    "id": "gym_14",
+    "hops": 2,
+    "question": "Is there a barbell exercise that works the glutes?",
+    "gold_query": "muscle_workout(glutes, barbell, E)",
+    "answer": true
+  },
+  {
+    "id": "gym_15",
+    "hops": 2,
+    "question": "Is there a dumbbell exercise that works the back?",
+    "gold_query": "muscle_workout(back, dumbbell, E)",
+    "answer": false
+  },
+  {
+    "id": "gym_16",
+    "hops": 2,
+    "question": "Is there a bodyweight exercise that targets the core?",
+    "gold_query": "muscle_workout(core, bodyweight, E)",
+    "answer": true
+  }
+]
