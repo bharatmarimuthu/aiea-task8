@@ -1,0 +1,34 @@
+{
+  "logic-lm-rag": {
+    "n": 16,
+    "accuracy": 0.875,
+    "exe_rate": 1.0,
+    "exe_acc": 0.875,
+    "goal_exact": 0.75,
+    "refined": 0
+  },
+  "logic-lm-full": {
+    "n": 16,
+    "accuracy": 0.625,
+    "exe_rate": 0.9375,
+    "exe_acc": 0.6666666666666666,
+    "goal_exact": 0.5625,
+    "refined": 1
+  },
+  "logic-lm-none": {
+    "n": 16,
+    "accuracy": 0.875,
+    "exe_rate": 1.0,
+    "exe_acc": 0.875,
+    "goal_exact": 0.6875,
+    "refined": 0
+  },
+  "direct": {
+    "n": 16,
+    "accuracy": 0.75,
+    "exe_rate": 1.0,
+    "exe_acc": 0.75,
+    "goal_exact": null,
+    "refined": 0
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "logic-lm-rag": {
+    "n": 16,
+    "accuracy": 0.75,
+    "exe_rate": 1.0,
+    "exe_acc": 0.75,
+    "goal_exact": 0.6875,
+    "refined": 1
+  }
+}
